@@ -1,0 +1,1 @@
+# nota_de_aplicacion_flipper_zero
