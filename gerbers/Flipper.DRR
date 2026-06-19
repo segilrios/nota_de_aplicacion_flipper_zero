@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Flipper.PcbDoc   29/05/2026  8:26:30 p. m.
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : Flipper-RoundHoles-Plated.TXT
+ASCII Non-Plated RoundHoles File : Flipper-RoundHoles-NonPlated.TXT
+ASCII Plated SlotHoles File : Flipper-SlotHoles-Plated.TXT
+EIA File   : Flipper.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.3mm (12mil)                                             Round             21        PTH        33.13mm (1.30inch)
+T2      0.305mm (12mil)                                           Round             60        PTH        291.76mm (11.49inch)
+T3      0.6mm (24mil)                                             Slot              4         PTH        38.17mm (1.50inch)
+T4      0.762mm (30mil)                                           Round             4         PTH        36.28mm (1.43inch)
+T5      0.889mm (35mil)                                           Round             8         PTH        18.03mm (0.71inch)
+T6      0.65mm (26mil)                                            Round             2         NPTH       5.78mm (0.23inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              99
+
+Total Processing Time (hh:mm:ss) : 00:00:00

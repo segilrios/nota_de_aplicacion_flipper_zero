@@ -1,0 +1,15 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [Flipper.PrjPcb]
+   Generated File[Flipper-RoundHoles-Plated.TXT]
+   Generated File[Flipper-RoundHoles-NonPlated.TXT]
+   Generated File[Flipper-SlotHoles-Plated.TXT]
+   Generated File[Flipper.DRL]
+   Generated File[Flipper.LDP]
+   Generated File[Flipper.DRR]
+
+
+Files Generated   : 6
+Documents Printed : 0
+
+Finished Output Generation At 8:26:30 p. m. On 29/05/2026
